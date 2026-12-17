@@ -16,12 +16,6 @@ A PostgreSQL star schema for three stores (Store 1 in Nakuru, Store 2 in Kisumu,
 2. Drill-down: Store 1 by month, then by day for December.
 3. Roll-up: days to quarters, with a full-year total from `ROLLUP`.
 
-```bash
-createdb retail
-psql -d retail -f retail_sales_warehouse.sql
-psql -d retail -f retail_sales_complete_analysis.sql
-```
-
 ## Results
 
 - Electronics is 78.8% of revenue. Inside that slice, Store 1 (Nakuru) leads with KSh 68.1 million, ahead of Kisumu (KSh 49.9 million) and Meru (KSh 39.7 million). Laptops bring in the most revenue; wireless mice sell the most units.
